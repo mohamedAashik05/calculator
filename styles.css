@@ -1,0 +1,52 @@
+button{
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+    margin: 0;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 50%;
+    font-weight: bold;
+    background-color: rgb(66, 66, 66);
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(68, 68, 68);
+}
+
+.operator-btn{
+    background-color:rgb(241, 117, 15);
+    color: rgb(255, 255, 255);
+}
+
+#buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;  
+    padding: 0;
+    border: black solid 1px;
+    border-radius: 10px;
+    background-color: rgb(3, 3, 3);
+    width: 400px;
+}
+
+#display{
+    width: 100%;
+    height: 50px;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-align: left;
+    padding-right: 10px;
+    border: black solid 1px;
+    border-radius: 50px;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(179, 179, 179);
+}
